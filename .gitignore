@@ -1,0 +1,5 @@
+# Repo de dependencias vendorizadas: los crates se versionan aquí.
+target/
+*.log
+*.img
+.DS_Store
