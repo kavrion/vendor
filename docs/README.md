@@ -1,7 +1,7 @@
 # vendor — documentación
 
 Portal de documentación de las dependencias externas vendorizadas del
-workspace de Kavrion/X Linux. El [README raíz](../README.md) resume el
+workspace de Kavrion. El [README raíz](../README.md) resume el
 contenido; estas páginas cubren estructura, actualización y licencias.
 
 Estado de referencia (2026-12-13): `uefi 0.42.0` y 13 dependencias más, 14
