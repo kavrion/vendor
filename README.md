@@ -1,6 +1,6 @@
 # vendor — dependencias externas del workspace
 
-Repositorio de las dependencias externas vendorizadas de Kavrion/X Linux:
+Repositorio de las dependencias externas vendorizadas de Kavrion:
 `uefi 0.42.0` y su cierre de 13 crates (14 en total, unos 7 MB de fuentes).
 
 No es código de Kavrion, no está modificado y no se relicencia: cada crate
